@@ -1,17 +1,46 @@
-# React + Vite
+# Restaurant App - Lumière
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium restaurant application with a React frontend and a Node.js/Express backend. Includes a dynamic menu, reservation system, and contact form.
 
-Currently, two official plugins are available:
+## Features
+- **Dynamic Menu**: Fetches culinary delights from an SQLite database.
+- **Reservation System**: Real-time table booking with backend storage.
+- **Contact Form**: Integrated messaging system.
+- **Premium UI**: Modern, responsive design with glassmorphism and animations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **Frontend**: React, Vite, Framer Motion, Lucide React.
+- **Backend**: Node.js, Express, SQLite3, CORS.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js (v18+)
+- npm or yarn
 
-## Expanding the ESLint configuration
+### Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Restaurant-App
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Naresh-14/Restaurant-App.git
+   cd Restaurant-App
+   ```
+
+2. **Setup Backend**:
+   ```bash
+   cd server
+   npm install
+   node index.js
+   ```
+
+3. **Setup Frontend**:
+   ```bash
+   cd ../client
+   npm install
+   npm run dev
+   ```
+
+## Project Structure
+- `/client`: React application source code.
+- `/server`: Node.js server and SQLite database.
+- `/server/database.js`: Database schema and seed data.
