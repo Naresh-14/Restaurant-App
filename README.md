@@ -28,19 +28,19 @@ A premium restaurant application with a React frontend and a Node.js/Express bac
 
 2. **Setup Backend**:
    ```bash
-   cd server
+   cd backend
    npm install
    node index.js
    ```
 
 3. **Setup Frontend**:
    ```bash
-   cd ../client
+   cd ../frontend
    npm install
    npm run dev
    ```
 
 ## Project Structure
-- `/client`: React application source code.
-- `/server`: Node.js server and SQLite database.
-- `/server/database.js`: Database schema and seed data.
+- `/frontend`: React application source code.
+- `/backend`: Node.js server and SQLite database.
+- `/backend/database.js`: Database schema and seed data.
