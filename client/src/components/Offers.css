@@ -1,0 +1,87 @@
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.offer-card {
+    position: relative;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+}
+
+.offer-glow {
+    position: absolute;
+    top: -20%;
+    left: -20%;
+    width: 140%;
+    height: 140%;
+    opacity: 0.05;
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.deal-icon-wrapper {
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.deal-icon {
+    width: 60px;
+    height: 60px;
+    color: var(--primary-gold);
+}
+
+.offer-card h4 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.offer-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.deal-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-gold);
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-book {
+    background: transparent;
+    border: 1px solid var(--primary-gold);
+    color: var(--primary-gold);
+    padding: 10px 30px;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    position: relative;
+    z-index: 1;
+}
+
+.btn-book:hover {
+    background: var(--primary-gold);
+    color: #000;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+}
+
+@media (max-width: 992px) {
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+}

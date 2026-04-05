@@ -1,0 +1,68 @@
+.testimonials-slider {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.testimonial-card {
+    padding: 60px 40px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    border: 1px solid var(--glass-border);
+    margin: 20px 10px;
+}
+
+.quote-icon {
+    width: 40px;
+    height: 40px;
+    color: var(--primary-gold);
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+.rating {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 25px;
+}
+
+.review-text {
+    font-size: 1.5rem;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: var(--text-primary);
+}
+
+.reviewer-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--primary-gold);
+}
+
+.reviewer-role {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Slick Dots Styling */
+.slick-dots li button:before {
+    color: var(--primary-gold) !important;
+    font-size: 12px;
+}
+
+.slick-dots li.slick-active button:before {
+    color: var(--primary-gold) !important;
+    opacity: 1;
+}
+
+@media (max-width: 768px) {
+    .review-text {
+        font-size: 1.1rem;
+    }
+}
